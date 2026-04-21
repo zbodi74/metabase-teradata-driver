@@ -21,7 +21,7 @@
  :aliases
     {:dev
             {:extra-deps
-             { io.github.metabase/metabase { :git/tag "v0.50.31", :git/sha "1a8c47" } }
+             { io.github.metabase/metabase { :git/tag "v0.55.23", :git/sha "91032c" } }
             }
     }
 }
